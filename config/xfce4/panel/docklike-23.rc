@@ -1,0 +1,16 @@
+[user]
+pinned=librewolf;vesktop;feishin;kitty;thunar;
+noWindowsListIfSingle=false
+onlyDisplayVisible=true
+showPreviews=true
+showWindowCount=true
+middleButtonBehavior=1
+indicatorStyle=2
+inactiveIndicatorStyle=2
+inactiveColor=rgb(94,92,100)
+indicatorColor=rgb(255,255,255)
+indicatorOrientation=1
+indicatorColorFromTheme=true
+forceIconSize=false
+onlyDisplayScreen=false
+disableLauncherCounts=false

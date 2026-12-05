@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="64"
+   height="64"
+   version="1.1"
+   id="svg6"
+   sodipodi:docname="start-here-linux-mint.svg"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs6">
+    <linearGradient
+       id="paint0_linear_1016_105"
+       x1="50"
+       y1="50"
+       x2="550"
+       y2="550"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0.0684898"
+         stop-color="#0047AB"
+         id="stop7" />
+      <stop
+         offset="0.741212"
+         stop-color="#8A2BE2"
+         id="stop8" />
+    </linearGradient>
+  </defs>
+  <sodipodi:namedview
+     id="namedview6"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="7.703125"
+     inkscape:cx="32"
+     inkscape:cy="32"
+     inkscape:window-width="1354"
+     inkscape:window-height="691"
+     inkscape:window-x="6"
+     inkscape:window-y="37"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg6" />
+  <circle
+     style="fill:#86be43;stroke:none;stroke-width:0;stroke-miterlimit:4;stroke-dasharray:none"
+     id="path40"
+     cx="32"
+     cy="32"
+     r="28" />
+  <path
+     style="color:#000000;fill:#ffffff;stroke-width:0;-inkscape-stroke:none"
+     d="m 13.625002,14.937502 v 23.625 c 0,5.767891 4.732107,10.5 10.5,10.5 h 15.75 c 5.767891,0 10.5,-4.732109 10.5,-10.5 v -13.125 c 0,-4.318147 -3.556855,-7.875 -7.875,-7.875 -2.017297,0 -3.85003,0.797375 -5.25,2.064882 -1.399969,-1.267507 -3.232705,-2.064882 -5.25,-2.064882 -4.318147,0 -7.875,3.556853 -7.875,7.875 v 13.125 h 5.25 v -13.125 c 0,-1.480837 1.144163,-2.625 2.625,-2.625 1.480835,0 2.625,1.144163 2.625,2.625 v 13.125 h 5.25 v -13.125 c 0,-1.480837 1.144163,-2.625 2.625,-2.625 1.480835,0 2.625,1.144163 2.625,2.625 v 13.125 c 0,2.930585 -2.319415,5.25 -5.25,5.25 h -15.75 c -2.930587,0 -5.25,-2.319415 -5.25,-5.25 v -23.625 z"
+     id="path4193" />
+</svg>

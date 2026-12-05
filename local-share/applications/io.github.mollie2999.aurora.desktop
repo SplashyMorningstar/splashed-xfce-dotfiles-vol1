@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Aurora
+GenericName=Steam client
+Comment=Unofficial Steam client written in Rust
+Exec="/home/user/.local/bin/Aurora-1.0.0-rc7-x86_64.AppImage"
+Icon=aurora-1.0.0-rc7-x86_64
+Terminal=false
+Categories=Game;
+StartupWMClass=SteamInRust
+X-AppImage-Version=1.0.0-rc7
+
+TryExec=/home/user/.local/bin/Aurora-1.0.0-rc7-x86_64.AppImage

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Reboot into Easy Anti-Cheat
+Comment=Restarts immediately into the Easy Anti-Cheat boot entry, save your work first
+Exec=pkexec /usr/bin/eac-setup boot
+TryExec=pkexec
+Icon=system-reboot
+Terminal=false
+Categories=Game;
+Keywords=eac;anticheat;reboot;cachyos;
+Hidden=true
+

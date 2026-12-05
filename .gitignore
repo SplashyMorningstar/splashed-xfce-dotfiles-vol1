@@ -1,0 +1,13 @@
+# Cachés regenerables
+*.cache
+.icon-theme.cache
+
+# Basura del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporales y backups
+*.bak
+*.orig
+*~
