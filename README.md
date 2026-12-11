@@ -22,7 +22,6 @@ Solo archivos de configuración, sin scripts ni instaladores.
 - [Terminal](#terminal)
 - [Atajos](#atajos)
 - [Wallpapers](#wallpapers)
-- [Créditos](#créditos)
 
 ---
 
@@ -98,11 +97,3 @@ Tres fondos 4K de [Wallhaven](https://wallhaven.cc):
 - `wallhaven-zp2o2g.png` (el activo)
 - `wallhaven-qr5g5d.jpg`
 - `wallhaven-qr5ld5.jpg`
-
----
-
-## 🙏 Créditos
-
-- Wallpapers: [Wallhaven](https://wallhaven.cc).
-- Fuente: [JetBrainsMono Nerd Font](https://github.com/ryanoasis/nerd-fonts).
-- Tema, iconos y cursor: incluidos en este repo; los créditos originales pertenecen a sus autores.
