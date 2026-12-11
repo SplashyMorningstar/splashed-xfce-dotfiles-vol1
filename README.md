@@ -1,54 +1,108 @@
-# Splashed XFCE Dotfiles — Vol. 1
+<div align="center">
+  <img src="wallpapers/wallhaven-zp2o2g.png" alt="Fondo de escritorio incluido en el repo" width="100%"/>
+</div>
 
-Respaldo en crudo de mi escritorio XFCE. Sin scripts: clonar y copiar.
+<h1 align="center">Splashed XFCE Dotfiles — Vol. 1</h1>
 
-## Contenido
+<p align="center">
+Mi rice de XFCE: tema, iconos, cursor, panel, atajos y wallpapers.<br/>
+Solo archivos de configuración, sin scripts ni instaladores.
+</p>
 
-| Carpeta | Destino |
+---
+
+## 📑 Índice
+
+- [Qué incluye](#qué-incluye)
+- [Tema](#tema)
+- [Iconos](#iconos)
+- [Cursor](#cursor)
+- [Panel](#panel)
+- [Ventanas y escritorios](#ventanas-y-escritorios)
+- [Terminal](#terminal)
+- [Atajos](#atajos)
+- [Wallpapers](#wallpapers)
+- [Créditos](#créditos)
+
+---
+
+## 🧩 Qué incluye
+
+| Componente | Configuración |
 | --- | --- |
-| `config/` | `~/.config/` |
-| `local-share/` | `~/.local/share/` |
-| `themes/` | `~/.themes/` |
-| `icons/` | `~/.icons/` |
-| `wallpapers/` | `~/Wallpapers/` |
+| Tema GTK | `Celestial-Sea-Dark` (incluye variantes Aliz, Azul, Pueril y Sea) |
+| Iconos | `Green-Blue` |
+| Cursor | `Orbian-2.0-Evergreen` |
+| Panel | XFCE inferior con docklike, Whisker Menu, reloj, audio y CPU |
+| Terminal | Kitty con JetBrainsMono Nerd Font |
+| Navegador | LibreWolf por defecto |
+| Wallpapers | 3 fondos en 3840×2160 |
 
-Incluye el tema `Celestial-Sea-Dark`, iconos `Green-Blue`, cursor
-`Orbian-2.0-Evergreen`, el panel inferior con docklike, 4 escritorios,
-atajos y wallpapers.
+---
 
-## Restaurar
+## 🎨 Tema
 
-```bash
-git clone https://github.com/SplashyMorningstar/splashed-xfce-dotfiles-vol1.git
-cd splashed-xfce-dotfiles-vol1
+El tema activo es `Celestial-Sea-Dark`. En `themes/` están también las variantes completas `Celestial-Aliz`, `Celestial-Azul` y `Celestial-Pueril`, en versiones normal, Light, Dark, hdpi y xhdpi.
 
-# Ajustar las rutas guardadas (/home/user) a tu usuario actual
-grep -rIl '/home/user' config local-share | xargs -r sed -i "s#/home/user#$HOME#g"
+Incluye estilos para GTK 2/3/4, xfwm4, metacity, openbox, plank, unity, cinnamon, gnome-shell y labwc.
 
-# Si ya tienes configuración, guárdala antes:
-# cp -a ~/.config ~/.config.bak
+## 🖼️ Iconos
 
-mkdir -p ~/.themes ~/.icons ~/Wallpapers
+`Green-Blue` es el tema de iconos completo, con todos sus tamaños y el set de cursores. Es la parte más pesada del repo (~335 MB).
 
-cp -a config/.       ~/.config/
-cp -a local-share/.  ~/.local/share/
-cp -a themes/.       ~/.themes/
-cp -a icons/.        ~/.icons/
-cp -a wallpapers/.   ~/Wallpapers/
-```
+## 🖱️ Cursor
 
-Cierra sesión y vuelve a entrar, o recarga:
+`Orbian-2.0-Evergreen`, incluido en `icons/`, con sus tamaños y variantes.
 
-```bash
-xfce4-panel -r && xfdesktop --reload && xfwm4 --replace
-```
+## 🧱 Panel
 
-## Notas
+El panel está abajo, mide 34 px y usa modo oscuro. Plugins, de izquierda a derecha: Whisker Menu, docklike, separadores, cpugraph, control de volumen, reloj, power manager y acciones.
 
-- El panel necesita `xfce4-docklike-plugin` (Arch/CachyOS:
-  `xfce4-docklike-plugin-git`).
-- `icons/Green-Blue` es la mayor parte del repo (~335 MB).
-- Los lanzadores de Aurora y Yapfast apuntan a `~/.local/bin/`, pero los
-  AppImage no están incluidos.
-- Las posiciones de los iconos se guardan por monitor; en otra pantalla
-  pueden cambiar.
+El dock tiene fijadas: LibreWolf, Vesktop, Feishin, Kitty y Thunar. La configuración está en `config/xfce4/panel/docklike-23.rc`.
+
+## 🪟 Ventanas y escritorios
+
+- 4 escritorios.
+- Título de ventana centrado y ancho completo.
+- Botones `O|SHMC` (menú, ocultar, minimizar, maximizar, cerrar).
+- `xfwm4` con el tema `Default`, que toma los colores de Celestial-Sea-Dark.
+
+## 💻 Terminal
+
+Kitty con JetBrainsMono Nerd Font a 9 pt, opacidad 0.8, tabs tipo powerline y `Ctrl+Insert`/`Shift+Insert` para copiar y pegar.
+
+## ⌨️ Atajos
+
+| Atajo | Acción |
+| --- | --- |
+| `Alt+F1` | Menú de aplicaciones |
+| `Alt+F2` / `Alt+F3` / `Super+R` | Buscar aplicaciones (Appfinder) |
+| `Ctrl+Alt+T` | Terminal (Kitty) |
+| `Ctrl+Alt+F` / `Super+E` | Thunar |
+| `Ctrl+Alt+L` | Bloquear sesión |
+| `Ctrl+Alt+Supr` | Cerrar sesión |
+| `Ctrl+Shift+Esc` | Monitor de sistema |
+| `Ctrl+Alt+Esc` | xkill |
+| `Impr Pant` | Captura de pantalla |
+| `Alt+Impr Pant` | Captura de la ventana activa |
+| `Shift+Impr Pant` | Captura de una región |
+| `Super+P` | Configuración de pantallas |
+| `Alt+Super+S` | Lector de pantalla Orca |
+
+Los atajos completos están en `config/xfce4/xfconf/xfce-perchannel-xml/xfce4-keyboard-shortcuts.xml`.
+
+## 🖼️ Wallpapers
+
+Tres fondos 4K de [Wallhaven](https://wallhaven.cc):
+
+- `wallhaven-zp2o2g.png` (el activo)
+- `wallhaven-qr5g5d.jpg`
+- `wallhaven-qr5ld5.jpg`
+
+---
+
+## 🙏 Créditos
+
+- Wallpapers: [Wallhaven](https://wallhaven.cc).
+- Fuente: [JetBrainsMono Nerd Font](https://github.com/ryanoasis/nerd-fonts).
+- Tema, iconos y cursor: incluidos en este repo; los créditos originales pertenecen a sus autores.
